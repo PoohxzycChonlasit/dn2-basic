@@ -1,5 +1,5 @@
 app.ts
-# README.md
+README.md
 
 # ignore ตามด้วย .txt เพื่อไม่ให้ Git ติดตามไฟล์ที่มีนามสกุล .txt ในโปรเจคนี้
 # *.txt
