@@ -1,0 +1,13 @@
+app.ts
+README.md
+
+# ignore ตามด้วย .txt เพื่อไม่ให้ Git ติดตามไฟล์ที่มีนามสกุล .txt ในโปรเจคนี้
+# *.txt
+
+# dir1/
+
+dir3/*
+!dir3/.gitkeep
+
+.env*
+!.env.example
